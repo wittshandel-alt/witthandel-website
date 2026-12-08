@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="en" href="https://www.witthandel.de/en/brands/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css?v=20261204">
+  <link rel="stylesheet" href="/style.css?v=20261209">
   <meta property="og:title" content="Exclusive distribution partner for brands – Witt Handel">
   <meta property="og:description" content="Your exclusive distribution partner for German online retail: one partner instead of many sellers, controlled distribution, free advertising (PPC), monthly reporting – no fees and no risk for your brand.">
   <meta property="og:type" content="website">
@@ -111,6 +111,52 @@
       <p class="fine">Terms, range, territory, duration and exclusivity are agreed individually and in writing for each brand. We set our selling prices ourselves; your RRP is non-binding. This page describes the components of our offer, not a blanket commitment.</p>
     </div>
   </section>
+  <section class="proof" id="report">
+    <div class="wrap proof-grid">
+      <div>
+        <p class="kicker">Transparency you can see</p>
+        <h2>This is your monthly report.</h2>
+        <p class="intro">Every month, without asking: what sold, what is in stock, how the price develops – and who else offers your brand. Try it: type your brand, switch the month, compare before and after.</p>
+        <ul class="proof-list">
+          <li><b>Units &amp; revenue</b> per product and day</li>
+          <li><b>Stock</b> and how long it lasts</li>
+          <li><b>Price stability</b> across the month</li>
+          <li><b>Market watch</b>: unauthorised offers</li>
+        </ul>
+      </div>
+      <div class="demo" id="demo" data-lang="en">
+        <div class="demo-ctl">
+          <label class="demo-name"><span>Your brand</span><input id="demo-brand" maxlength="40" placeholder="Type your brand" autocomplete="off"></label>
+          <div class="demo-seg" data-g="m" role="group" aria-label="Month"><button type="button" data-m="0">Aug</button><button type="button" data-m="1">Sep</button><button type="button" data-m="2" class="on" aria-pressed="true">Oct</button></div>
+          <div class="demo-seg" data-g="v" role="group" aria-label="Compare"><button type="button" data-v="0">Before</button><button type="button" data-v="1" class="on" aria-pressed="true">With Witthandel</button></div>
+        </div>
+        <figure class="report" aria-label="Example of a monthly report with fictitious numbers">
+          <div class="r-top"><span class="r-mark">Witthandel</span><span>Brand report · <b data-d="month">October</b> 2026</span><em data-d="brand">Example brand</em></div>
+          <div class="r-kpis">
+            <div><span>Units</span><b data-d="k0">1.284</b><small data-d="k0s" class="up">▲ 18 % vs last month</small></div>
+            <div><span>Revenue</span><b data-d="k1">18.420&nbsp;€</b><small data-d="k1s"></small></div>
+            <div><span>Sellers</span><b data-d="k2">1</b><small data-d="k2s" class="up">only us</small></div>
+            <div><span>Price</span><b data-d="k3">±0 %</b><small data-d="k3s" class="up">stable at RRP</small></div>
+          </div>
+          <p class="r-cap">Selling price per day</p>
+          <svg class="r-chart" viewBox="0 0 600 150" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="rg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#48d5a2" stop-opacity=".35"/><stop offset="1" stop-color="#48d5a2" stop-opacity="0"/></linearGradient></defs>
+            <line class="r-uvp" x1="0" x2="600" y1="52" y2="52"/>
+            <path fill="url(#rg)" d="M0,150 L600,150 Z"/>
+            <path fill="none" d="M0,52 L600,52"/>
+          </svg>
+          <div class="r-rows">
+            <div><span>Example brand · 250 ml</span><i style="--w:100%"></i><b>612</b></div>
+            <div><span>Example brand · pack of 3</span><i style="--w:64%"></i><b>391</b></div>
+            <div><span>Example brand · refill</span><i style="--w:46%"></i><b>281</b></div>
+          </div>
+          <div class="r-watch"><span class="dot"></span><span data-d="watch">Market watch: 2 unauthorised offers found and reported to you</span></div>
+          <figcaption>Example with fictitious numbers – your report shows your real data.</figcaption>
+        </figure>
+        <a class="btn light demo-cta" href="#brand-check"><span>Request this report for <b data-d="brand2">your brand</b></span> <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
   <section id="brands" class="dark" style="border-top: 1px solid var(--line-dark)">
     <div class="wrap">
       <p class="kicker">For brands &amp; manufacturers</p>
@@ -181,5 +227,6 @@
 </footer>
 <script src="/mail.js?v=20261107b" defer></script>
 <script src="/brandcheck.js?v=20261120" defer></script>
+<script src="/demo.js?v=20261209" defer></script>
 </body>
 </html>

@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="en" href="https://www.witthandel.de/en/brands/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css?v=20261204">
+  <link rel="stylesheet" href="/style.css?v=20261209">
   <meta property="og:title" content="Exklusiver Vertriebspartner für Marken – Witt Handel">
   <meta property="og:description" content="Ihr exklusiver Vertriebspartner für den deutschen Onlinehandel: ein Partner statt vieler Händler, kontrollierter Vertrieb, kostenlose Werbung (PPC), monatliches Reporting – ohne Gebühren und ohne Risiko für Ihre Marke.">
   <meta property="og:type" content="website">
@@ -116,7 +116,7 @@
       <div>
         <p class="kicker">Transparenz, die Sie sehen</p>
         <h2>So sieht Ihr Monatsbericht aus.</h2>
-        <p class="intro">Jeden Monat, ohne Nachfrage: was verkauft wurde, was auf Lager liegt, wie sich der Preis entwickelt – und wer Ihre Marke sonst noch anbietet.</p>
+        <p class="intro">Jeden Monat, ohne Nachfrage: was verkauft wurde, was auf Lager liegt, wie sich der Preis entwickelt – und wer Ihre Marke sonst noch anbietet. Probieren Sie es aus: Marke eintippen, Monat wechseln, vorher und nachher vergleichen.</p>
         <ul class="proof-list">
           <li><b>Absatz &amp; Umsatz</b> pro Produkt und Tag</li>
           <li><b>Bestand</b> und wie lange er reicht</li>
@@ -124,27 +124,37 @@
           <li><b>Marktbeobachtung</b>: unautorisierte Angebote</li>
         </ul>
       </div>
-      <figure class="report" aria-label="Beispiel eines Monatsberichts mit fiktiven Zahlen">
-        <div class="r-top"><span class="r-mark">Witthandel</span><span>Markenbericht · Oktober 2026</span><em>Beispielmarke</em></div>
-        <div class="r-kpis">
-          <div><span>Absatz</span><b>1.284</b><small class="up">▲ 18 % ggü. Vormonat</small></div>
-          <div><span>Umsatz</span><b>18.420&nbsp;€</b><small class="up">▲ 14 %</small></div>
-          <div><span>Bestand reicht</span><b>41 Tage</b><small>Nachbestellung am 12.11.</small></div>
-          <div><span>Buy Box</span><b>96&nbsp;%</b><small>Preis stabil</small></div>
+      <div class="demo" id="demo" data-lang="de">
+        <div class="demo-ctl">
+          <label class="demo-name"><span>Ihre Marke</span><input id="demo-brand" maxlength="40" placeholder="Marke eintippen" autocomplete="off"></label>
+          <div class="demo-seg" data-g="m" role="group" aria-label="Monat"><button type="button" data-m="0">Aug</button><button type="button" data-m="1">Sep</button><button type="button" data-m="2" class="on" aria-pressed="true">Okt</button></div>
+          <div class="demo-seg" data-g="v" role="group" aria-label="Vergleich"><button type="button" data-v="0">Vorher</button><button type="button" data-v="1" class="on" aria-pressed="true">Mit Witthandel</button></div>
         </div>
-        <svg class="r-chart" viewBox="0 0 600 150" preserveAspectRatio="none" aria-hidden="true">
-          <defs><linearGradient id="rg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#48d5a2" stop-opacity=".35"/><stop offset="1" stop-color="#48d5a2" stop-opacity="0"/></linearGradient></defs>
-          <path d="M0,112 L20,104 L40,108 L60,96 L80,99 L100,88 L120,94 L140,82 L160,86 L180,74 L200,80 L220,70 L240,76 L260,64 L280,70 L300,58 L320,66 L340,54 L360,60 L380,48 L400,56 L420,44 L440,50 L460,40 L480,46 L500,34 L520,42 L540,30 L560,36 L580,26 L600,30 L600,150 L0,150Z" fill="url(#rg)"/>
-          <path d="M0,112 L20,104 L40,108 L60,96 L80,99 L100,88 L120,94 L140,82 L160,86 L180,74 L200,80 L220,70 L240,76 L260,64 L280,70 L300,58 L320,66 L340,54 L360,60 L380,48 L400,56 L420,44 L440,50 L460,40 L480,46 L500,34 L520,42 L540,30 L560,36 L580,26 L600,30" fill="none" stroke="#48d5a2" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
-        </svg>
-        <div class="r-rows">
-          <div><span>Produkt A · 250 ml</span><i style="--w:100%"></i><b>612</b></div>
-          <div><span>Produkt B · 3er-Pack</span><i style="--w:64%"></i><b>391</b></div>
-          <div><span>Produkt C · Nachfüller</span><i style="--w:46%"></i><b>281</b></div>
-        </div>
-        <div class="r-watch"><span class="dot"></span>Marktbeobachtung: 2 unautorisierte Angebote gefunden und Ihnen gemeldet</div>
-        <figcaption>Beispiel mit fiktiven Zahlen – Ihr Bericht zeigt Ihre echten Daten.</figcaption>
-      </figure>
+        <figure class="report" aria-label="Beispiel eines Monatsberichts mit fiktiven Zahlen">
+          <div class="r-top"><span class="r-mark">Witthandel</span><span>Markenbericht · <b data-d="month">Oktober</b> 2026</span><em data-d="brand">Beispielmarke</em></div>
+          <div class="r-kpis">
+            <div><span>Absatz</span><b data-d="k0">1.284</b><small data-d="k0s" class="up">▲ 18 % ggü. Vormonat</small></div>
+            <div><span>Umsatz</span><b data-d="k1">18.420&nbsp;€</b><small data-d="k1s"></small></div>
+            <div><span>Händler</span><b data-d="k2">1</b><small data-d="k2s" class="up">nur wir</small></div>
+            <div><span>Preis</span><b data-d="k3">±0 %</b><small data-d="k3s" class="up">stabil auf UVP</small></div>
+          </div>
+          <p class="r-cap">Verkaufspreis je Tag</p>
+          <svg class="r-chart" viewBox="0 0 600 150" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="rg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#48d5a2" stop-opacity=".35"/><stop offset="1" stop-color="#48d5a2" stop-opacity="0"/></linearGradient></defs>
+            <line class="r-uvp" x1="0" x2="600" y1="52" y2="52"/>
+            <path fill="url(#rg)" d="M0,150 L600,150 Z"/>
+            <path fill="none" d="M0,52 L600,52"/>
+          </svg>
+          <div class="r-rows">
+            <div><span>Beispielmarke · 250 ml</span><i style="--w:100%"></i><b>612</b></div>
+            <div><span>Beispielmarke · 3er-Pack</span><i style="--w:64%"></i><b>391</b></div>
+            <div><span>Beispielmarke · Nachfüller</span><i style="--w:46%"></i><b>281</b></div>
+          </div>
+          <div class="r-watch"><span class="dot"></span><span data-d="watch">Marktbeobachtung: 2 unautorisierte Angebote gefunden und Ihnen gemeldet</span></div>
+          <figcaption>Beispiel mit fiktiven Zahlen – Ihr Bericht zeigt Ihre echten Daten.</figcaption>
+        </figure>
+        <a class="btn light demo-cta" href="#marken-check"><span>Diesen Bericht für <b data-d="brand2">Ihre Marke</b> anfordern</span> <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
     </div>
   </section>
 
@@ -219,5 +229,6 @@
 </footer>
 <script src="/mail.js?v=20261107b" defer></script>
 <script src="/brandcheck.js?v=20261120" defer></script>
+<script src="/demo.js?v=20261209" defer></script>
 </body>
 </html>

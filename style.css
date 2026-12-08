@@ -490,3 +490,32 @@ canvas.hero-orb { position: absolute; z-index: 0; right: max(-60px, calc(50% - 7
 .js .report .r-rows i { transition: width 1s cubic-bezier(.2,.8,.2,1); }
 .js .report:not(.in) .r-rows i { width: 0 !important; }
 @media (prefers-reduced-motion: reduce) { .js .rv { opacity: 1; transform: none; transition: none; } .js .report:not(.in) .r-rows i { width: var(--w) !important; } }
+
+/* the live brand demo (09.12.2026): type your brand, switch the month, before / with Witthandel – fictitious numbers */
+.demo { display: grid; gap: 14px; min-width: 0; }
+.demo-ctl { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.demo-name { display: flex; align-items: center; gap: 10px; flex: 1 1 220px; padding: 6px 6px 6px 14px; border-radius: 999px;
+  background: rgba(255,255,255,.05); border: 1px solid var(--line-dark); }
+.demo-name span { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--on-dark-muted); white-space: nowrap; }
+.demo-name input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--on-dark); font: inherit; font-size: 15px; padding: 6px 4px; }
+.demo-name:focus-within { border-color: rgba(72,213,162,.5); }
+.demo-seg { display: inline-flex; padding: 3px; border-radius: 999px; background: rgba(255,255,255,.05); border: 1px solid var(--line-dark); }
+.demo-seg button { border: 0; background: transparent; color: var(--on-dark-muted); font: inherit; font-size: 13px; font-weight: 600; padding: 7px 13px; border-radius: 999px; cursor: pointer;
+  transition: background .25s, color .25s; }
+.demo-seg button.on { background: var(--on-dark); color: var(--ink); }
+.r-top b { font-weight: 600; color: var(--on-dark); }
+.r-cap { margin: 10px 0 -4px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--on-dark-muted); }
+.r-chart path { transition: d .7s cubic-bezier(.2,.8,.2,1); }
+.r-chart path:nth-of-type(2) { stroke: #48d5a2; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.r-chart path.war { stroke: #e0a06a; }
+.r-uvp { stroke: rgba(244,242,236,.28); stroke-dasharray: 4 5; vector-effect: non-scaling-stroke; }
+.report.before .r-chart stop { stop-color: #e0a06a; }
+.r-kpis b.bad, .r-kpis small.bad { color: #e0a06a; }
+.r-rows i { transition: width .7s cubic-bezier(.2,.8,.2,1); }
+.report.before .r-rows i { background: linear-gradient(90deg, #e0a06a, rgba(224,160,106,.25)); }
+.r-watch.bad { background: rgba(224,160,106,.08); border-color: rgba(224,160,106,.35); color: #efc59c; }
+.r-watch.bad .dot { background: #e0a06a; box-shadow: 0 0 0 4px rgba(224,160,106,.18); }
+.demo .report { transform: none; }
+.demo-cta { justify-self: start; }
+@media (max-width: 560px) { .demo-ctl { gap: 8px; } .demo-seg button { padding: 7px 11px; } .demo-cta { justify-self: stretch; justify-content: center; } }
+.demo-cta b { font-weight: 700; }
