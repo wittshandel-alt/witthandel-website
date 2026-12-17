@@ -24,10 +24,22 @@
     </nav>
   </div>
 </header>
-<main class="wrap legal">
+<main class="wrap nf">
+  <p class="nf-code" aria-hidden="true">404</p>
   <h1>Seite nicht gefunden</h1>
-  <p>Diese Seite gibt es nicht (mehr). <a href="/">Zur Startseite</a> · <a href="/en/" lang="en">English</a></p>
+  <p class="nf-sub">Diese Seite gibt es nicht (mehr). <span lang="en">This page doesn't exist (any more).</span></p>
+  <p class="nf-go"><a class="btn" href="/">Zur Startseite</a><a class="btn ghost" href="/en/" lang="en">English</a></p>
 </main>
+<style>
+.nf { min-height: 62vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 120px 20px 80px; }
+.nf-code { margin: 0; font: 200 clamp(110px, 22vw, 220px)/.9 var(--display); letter-spacing: -.06em;
+  background: linear-gradient(180deg, #ffffff, #9fe9c9); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 0 40px rgba(94,230,176,.18)); }
+.nf h1 { margin: 18px 0 8px; font: 600 clamp(26px, 4vw, 40px)/1.1 var(--display); letter-spacing: -.02em; }
+.nf-sub { color: var(--muted); margin: 0 0 26px; } .nf-sub span { display: block; margin-top: 4px; font-size: .92em; opacity: .8; }
+.nf-go { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin: 0; }
+.nf-go .btn { display: inline-flex; align-items: center; padding: 12px 22px; border-radius: 999px; background: #eef4f1; color: #040706; text-decoration: none; font-weight: 600; font-size: 14px; }
+.nf-go .btn.ghost { background: transparent; color: #eef4f1; border: 1px solid rgba(238,244,241,.2); }
+</style>
 <footer class="site">
   <div class="wrap">
     <p class="big-mark" aria-hidden="true">WITTHANDEL</p>
