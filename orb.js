@@ -24,7 +24,7 @@
     if (!calm) { rot += 0.0022; mx += (tx - mx) * 0.04; my += (ty - my) * 0.04; }
     var cs = Math.cos(rot + mx * 0.5), sn = Math.sin(rot + mx * 0.5), tl = 0.35 + my * 0.35, ct = Math.cos(tl), st = Math.sin(tl);
     ctx.clearRect(0, 0, W, H); ctx.globalCompositeOperation = "lighter";
-    var g = ctx.createRadialGradient(cx, cy, R * 0.1, cx, cy, R * 1.5); g.addColorStop(0, "rgba(72,213,162,.16)"); g.addColorStop(1, "rgba(0,0,0,0)");
+    var g = ctx.createRadialGradient(cx, cy, R * 0.1, cx, cy, R * 1.5); g.addColorStop(0, "rgba(94,230,176,.16)"); g.addColorStop(1, "rgba(0,0,0,0)");
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
     var S = new Array(N);
     for (i = 0; i < N; i++) { var p = P[i], b = 1 + 0.018 * Math.sin(t * 1.3 + p[1] * 4);
@@ -32,11 +32,11 @@
       S[i] = [cx + x2 * R * f, cy + y2 * R * f, z3]; }
     ctx.lineWidth = D * 0.7;
     for (i = 0; i < E.length; i++) { var A = S[E[i][0]], B = S[E[i][1]], d = (2 - (A[2] + B[2]) / 2) / 3;
-      ctx.strokeStyle = "rgba(72,213,162," + (0.04 + d * 0.2).toFixed(3) + ")"; ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.lineTo(B[0], B[1]); ctx.stroke(); }
+      ctx.strokeStyle = "rgba(94,230,176," + (0.04 + d * 0.2).toFixed(3) + ")"; ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.lineTo(B[0], B[1]); ctx.stroke(); }
     for (i = 0; i < N; i++) { var s = S[i], de = (1.2 - s[2]) / 2.2;
       ctx.fillStyle = "rgba(120,230,190," + (0.15 + de * 0.6).toFixed(3) + ")"; ctx.beginPath(); ctx.arc(s[0], s[1], D * (0.6 + de * 1.4), 0, 6.283); ctx.fill(); }
     for (i = 0; i < BRAND.length; i++) { var bp = S[BRAND[i]], dep = (1.2 - bp[2]) / 2.2, pul = 1 + 0.25 * Math.sin(t * 2 + i);
-      ctx.fillStyle = "rgba(201,169,106," + (0.12 * dep).toFixed(3) + ")"; ctx.beginPath(); ctx.arc(bp[0], bp[1], D * 9 * pul * dep, 0, 6.283); ctx.fill();
+      ctx.fillStyle = "rgba(160,240,205," + (0.12 * dep).toFixed(3) + ")"; ctx.beginPath(); ctx.arc(bp[0], bp[1], D * 9 * pul * dep, 0, 6.283); ctx.fill();
       ctx.fillStyle = "rgba(232,200,130," + (0.4 + dep * 0.6).toFixed(3) + ")"; ctx.beginPath(); ctx.arc(bp[0], bp[1], D * (1.6 + dep * 2.2), 0, 6.283); ctx.fill(); }
     if (!calm && Math.random() < 0.05 && sparks.length < 14) spark();
     for (i = sparks.length - 1; i >= 0; i--) { var sp = sparks[i]; sp.t += 0.016 * sp.speed * 3; var seg = Math.floor(sp.t);
