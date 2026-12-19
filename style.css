@@ -574,4 +574,4 @@ section.light-band .facts-box dd { color: #0c1511; }
 section.light-band .facts-box dl > * { border-color: rgba(12,21,17,.08); }
 section.light-band .badge { color: #1e7a5a; }
 /* the fixed top bar stays solid dark over the light section (no grey haze on the phone) */
-header.site { background: rgba(4,7,6,.94); }
+header.site { background: #050807; }
