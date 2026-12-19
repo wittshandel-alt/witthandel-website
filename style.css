@@ -554,3 +554,10 @@ nav.main .partner-login { color: var(--on-dark-muted); }
   .hero.calm .facts { margin-top: 64px; }
 }
 @media (prefers-reduced-motion: reduce) { .hero.calm .facts::after { animation: none; } }
+
+/* 19.12.2026 (Harry: the green band): the band of topics steps back – dark, thin lines, quiet words, a small green point between them, slower */
+.marquee { background: var(--ink); color: rgba(238,244,241,.55); border-block: 1px solid rgba(238,244,241,.08); }
+.marquee .track { padding: 18px 0; animation-duration: 70s; }
+.marquee span { font-size: 15px; font-weight: 400; letter-spacing: .04em; padding: 0 22px; }
+.marquee span::after { content: ""; display: inline-block; width: 4px; height: 4px; border-radius: 50%; background: var(--accent-bright); opacity: .7;
+  margin-left: 44px; vertical-align: middle; box-shadow: 0 0 8px rgba(94,230,176,.6); }
