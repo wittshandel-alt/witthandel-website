@@ -554,3 +554,24 @@ nav.main .partner-login { color: var(--on-dark-muted); }
   .hero.calm .facts { margin-top: 64px; }
 }
 @media (prefers-reduced-motion: reduce) { .hero.calm .facts::after { animation: none; } }
+
+/* 19.12.2026 (Harry: "is the page too dark"): the band in a deep emerald instead of bright green, and one light section –
+   the company facts – so the page reads dark, light, dark */
+.marquee { background: linear-gradient(90deg, #0c2e23, #114233 50%, #0c2e23); color: rgba(225,250,238,.82); border-block: 1px solid rgba(166,243,212,.14); }
+.marquee span { font-weight: 400; }
+.marquee span::after { color: #5ee6b0; opacity: .8; }
+section.light-band { --text: #0c1511; --muted: #5b6a63; --line: rgba(12,21,17,.10); --white: #ffffff; background: #f2f4f0; color: #0c1511; }
+section.light-band h2, section.light-band h3 { color: #0c1511; }
+section.light-band .kicker { color: #1e7a5a; }
+section.light-band .tile { background: #fff; border: 1px solid rgba(12,21,17,.08); color: #0c1511; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 12px 30px -18px rgba(0,0,0,.18); }
+section.light-band .tile p { color: #5b6a63; }
+section.light-band .tile.feature { background: linear-gradient(160deg, #1e7a5a, #145a43); color: #fff; border: 0; }
+section.light-band .tile.feature h3, section.light-band .tile.feature p, section.light-band .tile.feature .num { color: #fff; }
+section.light-band .tile.feature p { opacity: .85; }
+section.light-band .facts-box { background: #fff; border: 1px solid rgba(12,21,17,.08); color: #0c1511; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 18px 40px -24px rgba(0,0,0,.2); }
+section.light-band .facts-box dt { color: #6b7a72; }
+section.light-band .facts-box dd { color: #0c1511; }
+section.light-band .facts-box dl > * { border-color: rgba(12,21,17,.08); }
+section.light-band .badge { color: #1e7a5a; }
+/* the fixed top bar stays solid dark over the light section (no grey haze on the phone) */
+header.site { background: rgba(4,7,6,.94); }
