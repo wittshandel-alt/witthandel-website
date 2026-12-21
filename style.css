@@ -519,3 +519,59 @@ canvas.hero-orb { position: absolute; z-index: 0; right: max(-60px, calc(50% - 7
 .demo-cta { justify-self: start; }
 @media (max-width: 560px) { .demo-ctl { gap: 8px; } .demo-seg button { padding: 7px 11px; } .demo-cta { justify-self: stretch; justify-content: center; } }
 .demo-cta b { font-weight: 700; }
+
+/* ---------- 19.12.2026: the calm first screen (Harry: "the one we have now is a bit too much") ----------
+   centred, a light headline, one clear button, a thin line of light near the bottom with one slow point on it; no globe, no grid */
+.hero.calm { justify-content: center; text-align: center; padding-top: 120px; }
+.hero.calm .glow { inset: auto -25% -40% -25%; height: 75%; animation: none;
+  background: radial-gradient(50% 50% at 50% 50%, rgba(94,230,176,.18), rgba(94,230,176,.05) 55%, transparent 75%); }
+.hero.calm .eyebrow { justify-content: center; font-size: 12px; letter-spacing: .32em; color: rgba(238,244,241,.42); }
+.hero.calm .eyebrow::before { display: none; }
+.hero.calm h1 { font-weight: 300; font-size: clamp(42px, 6.4vw, 92px); line-height: 1.04; letter-spacing: -.03em; max-width: none; margin: 0 auto 26px; }
+.hero.calm h1 .soft { display: inline; font-weight: 400; background: linear-gradient(90deg, #dffcef, var(--accent-bright)); -webkit-background-clip: text; background-clip: text; }
+.hero.calm .lead { text-wrap: balance; max-width: 560px; margin: 0 auto 38px; font-size: clamp(16px, 1.35vw, 19px); line-height: 1.6; }
+.hero.calm .actions { justify-content: center; align-items: center; gap: 30px; }
+.hero.calm .quiet { color: var(--on-dark-muted); text-decoration: none; font-size: 15px; border-bottom: 1px solid rgba(238,244,241,.25); padding-bottom: 3px; transition: color .2s, border-color .2s; }
+.hero.calm .quiet:hover { color: var(--on-dark); border-color: var(--on-dark); }
+.hero.calm .facts { text-align: left; margin-top: clamp(70px, 11vh, 120px); }
+.hero.calm .facts span { display: block; line-height: 1.45; }
+.hero.calm .facts strong { font-weight: 400; font-size: clamp(24px, 2.4vw, 32px); }
+/* the facts' top edge is the line of light, one point drifts slowly along it */
+.hero.calm .facts { position: relative; border-top-color: transparent; }
+.hero.calm .facts::before { content: ""; position: absolute; left: -12vw; right: -12vw; top: -1px; height: 1px; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(166,243,212,.45) 28%, rgba(230,255,245,.85) 50%, rgba(166,243,212,.45) 72%, transparent); }
+.hero.calm .facts::after { content: ""; position: absolute; top: -4px; left: 50%; width: 7px; height: 7px; margin-left: -3.5px; border-radius: 50%; background: #f2fffa; pointer-events: none;
+  box-shadow: 0 0 14px 4px rgba(166,243,212,.7), 0 0 60px 10px rgba(94,230,176,.3); animation: calmDot 14s ease-in-out infinite alternate; }
+@keyframes calmDot { from { left: 38%; } to { left: 62%; } }
+.wordmark { filter: drop-shadow(0 0 6px rgba(166,243,212,.32)) drop-shadow(0 0 18px rgba(94,230,176,.16)); }
+nav.main .partner-login { color: var(--on-dark-muted); }
+@media (max-width: 600px) {
+  .hero.calm { padding-top: 104px; }
+  .hero.calm .eyebrow { letter-spacing: .16em; font-size: 10.5px; }
+  .hero.calm h1 { font-size: 40px; margin-bottom: 20px; }
+  .hero.calm .lead { font-size: 15.5px; margin-bottom: 28px; }
+  .hero.calm .actions { flex-direction: column; gap: 18px; }
+  .hero.calm .facts { margin-top: 64px; }
+}
+@media (prefers-reduced-motion: reduce) { .hero.calm .facts::after { animation: none; } }
+
+/* 19.12.2026 (Harry: "is the page too dark"): the band in a deep emerald instead of bright green, and one light section –
+   the company facts – so the page reads dark, light, dark */
+.marquee { background: linear-gradient(90deg, #0c2e23, #114233 50%, #0c2e23); color: rgba(225,250,238,.82); border-block: 1px solid rgba(166,243,212,.14); }
+.marquee span { font-weight: 400; }
+.marquee span::after { color: #5ee6b0; opacity: .8; }
+section.light-band { --text: #0c1511; --muted: #5b6a63; --line: rgba(12,21,17,.10); --white: #ffffff; background: #f2f4f0; color: #0c1511; }
+section.light-band h2, section.light-band h3 { color: #0c1511; }
+section.light-band .kicker { color: #1e7a5a; }
+section.light-band .tile { background: #fff; border: 1px solid rgba(12,21,17,.08); color: #0c1511; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 12px 30px -18px rgba(0,0,0,.18); }
+section.light-band .tile p { color: #5b6a63; }
+section.light-band .tile.feature { background: linear-gradient(160deg, #1e7a5a, #145a43); color: #fff; border: 0; }
+section.light-band .tile.feature h3, section.light-band .tile.feature p, section.light-band .tile.feature .num { color: #fff; }
+section.light-band .tile.feature p { opacity: .85; }
+section.light-band .facts-box { background: #fff; border: 1px solid rgba(12,21,17,.08); color: #0c1511; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 18px 40px -24px rgba(0,0,0,.2); }
+section.light-band .facts-box dt { color: #6b7a72; }
+section.light-band .facts-box dd { color: #0c1511; }
+section.light-band .facts-box dl > * { border-color: rgba(12,21,17,.08); }
+section.light-band .badge { color: #1e7a5a; }
+/* the fixed top bar stays solid dark over the light section (no grey haze on the phone) */
+header.site { background: #050807; }
